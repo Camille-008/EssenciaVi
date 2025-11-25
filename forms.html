@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link rel="stylesheet" type="text/css" href="forms.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Formulário</h1>
+  <form class="formulario" method="post"> 
+        <p> Envie uma mensagem preenchendo o formulário abaixo</p>
+        
+        <div class="field">
+            <label for="nome">Seu Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome*" required>
+        </div>
+
+        <div class="field">
+            <label for="telefone">Seu Telefone:</label>
+            <input type="date" name="nascimento">
+        </div>
+            
+            <label for="telefone">Nível de Satisfação:</label>
+                <input type="range" name="satisfacao" min="0" max="10">
+
+        <div class="field">
+            
+            <label for="telefone">Seu Telefone:</label>
+            <input type="text" id="telefone" name="telefone" placeholder="Digite seu Telefone">
+        </div>
+
+        <div class="field">
+            <label for="email">Seu E-Mail:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu E-Mail*" required>
+        </div>        
+        <div class="field radiobox">
+            <span>Sexo:</span>
+            <input type="radio" name="novidades" id="sim" value="sim" checked><label for="sim">Feminino</label>
+            <input type="radio" name="novidades" id="nao" value="nao"><label for="nao">Masculino</label>
+             <input type="radio" name="novidades" id="nao" value="nao"><label for="nao">Intersexo</label>
+        </div>
+        <div class="field radiobox">
+            <span>Estado Civil:</span>
+            <input type="radio" name="novidades" id="sim" value="sim" checked><label for="sim">Solteiro(a)</label>
+            <input type="radio" name="novidades" id="nao" value="nao"><label for="nao">Casado(a)</label>
+            <input type="radio" name="novidades" id="nao" value="nao"><label for="nao">Divorciado(a)</label>
+        </div>
+        <div class="field">
+            <label for="mensagem">Deixe uma mensagem sobre o que você sentiu falta no museu:</label>
+            <textarea name="mensagem" id="mensagem" placeholder="Mensagem*" required></textarea>
+        </div>
+
+        <input type="submit" name="acao" value="Enviar">
+    </form>
+</body>
+</html>
